@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[
+    a4paper,
+    left=25mm,
+    right=25mm,
+    top=25mm,
+    bottom=25mm
+]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{mathrsfs}
+\theoremstyle{definition}
+\newtheorem{definition}{Def}
+\newtheorem{theorem}[definition]{Thm}
+\newtheorem{corollary}[definition]{Cor}
+\newtheorem{proposition}[definition]{Prop}
+\newtheorem{remarks}[definition]{Rem}
+\newtheorem{notation}[definition]{Not}
+\newtheorem{example}[definition]{Eg}
+\onehalfspacing
+
+\title{
+    {\large\scshape Differential Equations}\\[0.8em]
+    {\Huge\bfseries Unit I: First Order Differential Equations}\\[0.5em]
+    {\LARGE Conventions and Preliminary Material}\\[0.8em]
+    \rule{0.8\textwidth}{0.4pt}
+}
+
+\author{Ricky Dai}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+\section{The Exponential Function}
+\begin{definition}
+    \leavevmode\par
+    Of primary importance in this course is the exponential function
+    \[
+    x(t) = e^{at},
+    \]
+    where $a$ is a constant.
+\end{definition}
+\begin{theorem}
+    Properties:\par
+    (1) $e^0 = 1$.\par
+    (2) $e^{at+c}=e^ce^{at}$.\par
+    (3) $e^{at}$ is never $0$.\par
+    (4) If $a>0$ then $\lim\limits_{t\to\infty}e^{at}=\infty$ and $\lim\limits_{t\to-\infty}e^{at}=0$.\par
+    (5) If $a<0$ then $\lim\limits_{t\to\infty}e^{at}=0$ and $\lim\limits_{t\to-\infty}e^{at}=\infty$\par
+    (6) For any positive $a$, $e^{at}$ grows much faster than any polynomial. Examples: $\lim\limits_{t\to\infty}e^t/t^3=\infty$, $\lim\limits_{t\to\infty}te^{-t}=0$.
+\end{theorem}
+\section{Variables and Parameters}
+\begin{definition}
+    \leavevmode\par
+    (1) Independent Variable: Can be freely set to any value (or any value within the given domain).\par
+    (2) Dependent Variable: Value depends on the value of other variables.\par
+    (3) Ordinary differential equations: Having only \textit{one} independent and \textit{one} dependent variable.
+\end{definition}
+\begin{definition}
+    \leavevmode\par
+    Parameter: Used to describe a set of (usually) similar things.\par
+    Parameterized: To write $x(t) = \frac{t^3}{3}+c$, where $c$ is an arbitrary constant, means a set of functions $x = x(t)$ \textit{parameterized} by $c$.\par
+    k-parameter family of functions: Functions with k paramters.
+\end{definition}
+\end{document}
