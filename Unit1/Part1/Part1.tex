@@ -64,4 +64,64 @@
     Parameterized: To write $x(t) = \frac{t^3}{3}+c$, where $c$ is an arbitrary constant, means a set of functions $x = x(t)$ \textit{parameterized} by $c$.\par
     k-parameter family of functions: Functions with k paramters.
 \end{definition}
+\section{Notations for Derivatives}
+\begin{definition}
+    \leavevmode\par
+    We will write
+    \[
+    \frac{dy}{dx},\quad y'\quad and\quad Dy
+    \]
+    to all mean the derivative of $y$ with respect to $x$.\par
+    When the independent variable is time $t$, we will usually adopt the physicist's notation $\dot{x}$ for the derivative.\par
+    For second derivatives we have
+    \[
+    \frac{d^2y}{dx^2}=y''=D^2y
+    \]
+    all mean the second derivative of $y$ with respect to $x$. If $x = x(t)$ is a function of time, we will also write $\ddot{x}$.\par
+    For higher derivatives we will use the notations
+    \[
+    \frac{d^ny}{dx^n}=y^{(n)}=D^ny
+    \]
+    to mean the $n^{th}$ derivative.
+\end{definition}
+\section{Differential Equations}
+\subsection{Definition of Differential Equations}
+\begin{definition}
+    \leavevmode\par
+    A differential equation is an equation expressing a relation between a function and its derivatives.
+\end{definition}
+\begin{example}
+    \leavevmode\par
+    Let $x$ be a function of t,
+    \[
+    \ddot{x}+8\dot{x}+7x=0.\tag{1}
+    \]
+    or
+    \[
+    \sqrt{xx^{(5)}}+\cos(t)e^{tx}+(x''x'x)^6=\sin(5t).\tag{2}
+    \]
+\end{example}
+\begin{definition}
+    \leavevmode\par
+    When the function in the differential equation has a single independent variable, we call it an \textbf{ordinary differential equation}. That is, the derivatives are ordinary derivatives, not partial derivatives. 
+\end{definition}
+\begin{definition}
+    \textbf{The Order of a Differential Equation}\par
+    The \textbf{order} of a differential equation is the order of the largest derivative appearing in it. Equation (1) is a \textit{second order} differential equation. Equation (2) is a \textit{fifth order} equation since the highest derivative is $x^{(5)}$.
+\end{definition}
+\subsection{Solving a Differential Equation}
+\begin{example}
+    \leavevmode\par
+    (1) \textbf{Checking a solution by substitution}\par
+    (2) \textbf{Rejecting a solution by substitution}\par
+    (3) \textbf{Parameterizing the set of solutions of a differential equations}\par
+    (4) \textbf{Initial Value Problems}
+\end{example}
+\begin{definition}
+    \textbf{Acronyms}\par
+    (1) Differential equation (DE).\par
+    (2) Ordinary differential equation (ODE).\par
+    (3) Initial value problem (IVP).\par
+    (4) Initial conditions (IC).
+\end{definition}
 \end{document}
